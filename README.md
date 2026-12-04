@@ -2,7 +2,7 @@
   -- stats ─────────────────────────────────────────────────
 
   > stars           1
-  > commits (ytd)   380
+  > commits (ytd)   381
   > pull requests   6  (6 merged)
 
   -- languages ─────────────────────────────────────────────
